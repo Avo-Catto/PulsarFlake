@@ -20,11 +20,11 @@ let
 in
 stdenv.mkDerivation rec {
     pname = "Pulsar";
-    version = "2.4.2";
+    version = "2.4.3";
 
     src = fetchTarball {
         url = "https://github.com/SpaceGT/Pulsar/releases/download/v${version}/pulsar-v${version}-linux-x64.tar.gz";
-        sha256 = "16zdshc1hd7sjkpz6kzh1vdbpj86i9cm1z12ssnb7ghsh9pjzfbw";
+        sha256 = "0cbpb0kb6rv26y6napnbha8ng8vhwxf80wabpf38s5cvgdb6wl9m";
     };
 
     # for Pulsar
